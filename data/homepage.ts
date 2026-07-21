@@ -1,131 +1,106 @@
 import {
   Feature,
   HeroSlide,
-  InstagramPost,
   ProductSection,
   PromoBanner,
 } from "@/types";
 
+export const heroProduct = {
+  slug: "aurora-wireless-earbuds-pro",
+  headline: "Technology Designed To Elevate Everyday Life.",
+  subheadline:
+    "Discover premium products engineered for modern living — where innovation meets everyday comfort.",
+  primaryCta: { text: "Shop Collection", href: "/shop" },
+  secondaryCta: { text: "Discover Innovation", href: "/#technology" },
+  specCards: [
+    { id: "1", icon: "truck", title: "Fast Shipping", description: "Free on orders over $75" },
+    { id: "2", icon: "award", title: "Premium Quality", description: "Curated for excellence" },
+    { id: "3", icon: "sparkles", title: "Curated Selection", description: "Handpicked innovations" },
+  ],
+};
+
 export const heroSlides: HeroSlide[] = [
   {
     id: "1",
-    image: "/hero/hero-1.jpg",
-    headline: "Premium Towels For Every Home",
-    description:
-      "Discover ultra-soft, long-lasting towels crafted from the finest materials for everyday luxury.",
-    ctaText: "Shop Now",
-    ctaLink: "/shop",
-  },
-  {
-    id: "2",
-    image: "/hero/hero-2.jpg",
-    headline: "Summer Beach Collection",
-    description:
-      "Bold colors and quick-dry fabrics designed for sunny days by the water.",
-    ctaText: "Explore Collection",
-    ctaLink: "/categories/beach-towels",
-  },
-  {
-    id: "3",
-    image: "/hero/hero-3.jpg",
-    headline: "Spa-Level Bathrobes",
-    description:
-      "Wrap yourself in plush comfort with our bestselling robe collection.",
-    ctaText: "Shop Bathrobes",
-    ctaLink: "/categories/bathrobes",
+    image: "/hero/hero-product.jpg",
+    headline: heroProduct.headline,
+    description: heroProduct.subheadline,
+    ctaText: heroProduct.primaryCta.text,
+    ctaLink: heroProduct.primaryCta.href,
   },
 ];
 
-export const features: Feature[] = [
+export const technologyHighlights: Feature[] = [
   {
     id: "1",
-    icon: "truck",
-    title: "Fast Shipping",
-    description: "Free shipping on orders over $75. Delivered in 3–5 business days.",
+    icon: "design",
+    title: "Modern Design",
+    description: "Products selected for clean aesthetics and intuitive functionality.",
   },
   {
     id: "2",
-    icon: "shield",
-    title: "Secure Checkout",
-    description: "Your payment information is protected with industry-standard encryption.",
+    icon: "truck",
+    title: "Fast Delivery",
+    description: "Free shipping on orders over $75. Delivered in 3–5 business days.",
   },
   {
     id: "3",
     icon: "award",
-    title: "Quality Guaranteed",
-    description: "Every product is backed by our 30-day satisfaction guarantee.",
-  },
-  {
-    id: "4",
-    icon: "headphones",
-    title: "Customer Support",
-    description: "Our team is available Mon–Fri to help with orders and product questions.",
+    title: "Quality Selection",
+    description: "Every product meets our standards for durability and performance.",
   },
 ];
 
+export const features: Feature[] = technologyHighlights;
+
 export const dealsEndTime = new Date(Date.now() + 1000 * 60 * 60 * 18).toISOString();
 
-/** Curated product lists — no slug appears twice across homepage sections */
+export const homepageFeaturedSlugs = [
+  "aurora-wireless-earbuds-pro",
+  "lumen-smart-desk-lamp",
+  "pulse-fitness-tracker-band",
+  "vertex-mechanical-keyboard",
+] as const;
+
 export const homepageDealsSlugs = [
-  "luxury-cotton-bath-towel-set",
-  "coastal-stripe-beach-towel",
-  "plush-hooded-bathrobe",
-  "monogrammed-gift-set",
+  "nova-smart-speaker-mini",
+  "zen-ergonomic-office-chair",
+  "pure-humidifier-ultra",
+  "flux-gaming-headset",
 ] as const;
 
 export const homepageBestsellerSlugs = [
-  "organic-bath-sheet",
-  "spa-terry-bath-towel",
-  "premium-hand-towel-set",
-  "microfiber-cleaning-cloth-set",
-] as const;
-
-export const homepageFeaturedSlugs = [
-  "quick-dry-bath-towel",
-  "striped-bath-towel-pair",
-  "waffle-knit-robe",
-  "soft-face-cloth-set",
+  "horizon-wireless-charger-pad",
+  "aero-portable-blender",
+  "silken-skincare-device",
+  "carbon-laptop-stand",
 ] as const;
 
 export const homepageSectionSlugs: Record<string, readonly string[]> = {
-  "cleaning-towels": [
-    "glass-cleaning-cloths",
-    "cotton-dish-towel-pack",
-    "shop-towel-roll",
-    "exfoliating-face-cloths",
-  ],
-  "beach-towels": [
-    "tropical-print-beach-towel",
-    "compact-travel-beach-towel",
-    "cabana-stripe-beach-towel",
-  ],
-  accessories: [
-    "towel-ladder-rack",
-    "wall-mounted-towel-hooks",
-    "towel-storage-basket",
-  ],
-  "face-towels": ["bamboo-face-towels", "spa-washcloth-trio"],
+  electronics: ["aurora-wireless-earbuds-pro", "horizon-wireless-charger-pad", "nova-smart-speaker-mini"],
+  home: ["lumen-smart-desk-lamp", "pure-humidifier-ultra", "ambient-led-strip-lights"],
+  kitchen: ["aero-portable-blender", "precision-pour-kettle", "smart-food-scale-pro"],
 };
 
 export const promotionalBanner: PromoBanner = {
   id: "1",
-  title: "Refresh Your Bathroom Essentials",
+  title: "Engineered For Modern Living.",
   description:
-    "Save up to 30% on select bath towel sets this week. Limited quantities available while supplies last.",
-  buttonText: "Shop the Sale",
-  buttonLink: "/shop?sale=true",
-  image: "/banners/promo-1.jpg",
+    "TJK HOLDINGS 2026 LLC is your destination for thoughtfully selected products that combine quality, innovation, and value. Explore our curated collections today.",
+  buttonText: "Explore More",
+  buttonLink: "/shop",
+  image: "/banners/innovation.jpg",
 };
 
 export const aboutSection = {
-  title: "Crafted For Comfort, Built To Last",
+  title: "Innovation For Everyday Living",
   description:
-    "At Otanwa Commerce, we believe everyday essentials should feel exceptional. Our towels are sourced from premium cotton and designed to stay soft wash after wash.",
+    "At TJK HOLDINGS 2026 LLC, we believe technology should enhance daily life without complexity. Our curated marketplace brings together premium products from trusted categories.",
   checklist: [
-    "100% premium long-staple cotton",
-    "OEKO-TEX certified materials",
-    "Ethically sourced manufacturing",
-    "Satisfaction guaranteed or your money back",
+    "Rigorously vetted product selection",
+    "Premium materials and build quality",
+    "Transparent pricing and policies",
+    "Dedicated customer support",
   ],
   buttonText: "Learn More About Us",
   buttonLink: "/about",
@@ -133,60 +108,45 @@ export const aboutSection = {
 };
 
 export const featuredCollection = {
-  title: "The Signature Collection",
+  title: "Featured Products",
   description:
-    "Our most-loved towels, chosen by thousands of customers for their softness, absorbency, and timeless style.",
+    "Handpicked innovations that represent the best of modern design, performance, and everyday utility.",
   bannerImage: "/banners/featured.jpg",
-  categorySlug: "bath-towels",
+  categorySlug: "electronics",
 };
 
 export const productSections: ProductSection[] = [
   {
     id: "1",
-    title: "Cleaning Towels",
-    categorySlug: "cleaning-towels",
-    viewMoreLink: "/categories/cleaning-towels",
+    title: "Electronics",
+    categorySlug: "electronics",
+    viewMoreLink: "/categories/electronics",
   },
   {
     id: "2",
-    title: "Beach Towels",
-    categorySlug: "beach-towels",
-    viewMoreLink: "/categories/beach-towels",
+    title: "Home",
+    categorySlug: "home",
+    viewMoreLink: "/categories/home",
   },
   {
     id: "3",
-    title: "Accessories",
-    categorySlug: "accessories",
-    viewMoreLink: "/categories/accessories",
-  },
-  {
-    id: "4",
-    title: "Face Towels",
-    categorySlug: "face-towels",
-    viewMoreLink: "/categories/face-towels",
+    title: "Kitchen",
+    categorySlug: "kitchen",
+    viewMoreLink: "/categories/kitchen",
   },
 ];
 
 export const bestSellerTabs = [
   { label: "All", slug: "all" },
-  { label: "Bath Towels", slug: "bath-towels" },
-  { label: "Bathrobes", slug: "bathrobes" },
-  { label: "Cleaning Towels", slug: "cleaning-towels" },
-];
-
-export const instagramPosts: InstagramPost[] = [
-  { id: "1", image: "/instagram/1.jpg", alt: "Folded bath towels on a wooden shelf" },
-  { id: "2", image: "/instagram/2.jpg", alt: "Spa bathroom with soft white linens" },
-  { id: "3", image: "/instagram/3.jpg", alt: "Colorful beach towels by the pool" },
-  { id: "4", image: "/instagram/4.jpg", alt: "Minimal bathroom styling with cotton towels" },
-  { id: "5", image: "/instagram/5.jpg", alt: "Stacked hand towels in neutral tones" },
-  { id: "6", image: "/instagram/6.jpg", alt: "Luxury linen display in a bright bathroom" },
+  { label: "Electronics", slug: "electronics" },
+  { label: "Home", slug: "home" },
+  { label: "Gaming", slug: "gaming" },
 ];
 
 export const newsletter = {
-  title: "Join the Otanwa Community",
+  title: "Stay Ahead.",
   description:
-    "Subscribe for exclusive offers, new arrivals, and styling inspiration delivered to your inbox.",
+    "Subscribe for exclusive launches, curated collections, and special offers delivered to your inbox.",
   placeholder: "Enter your email address",
   buttonText: "Subscribe",
 };
@@ -198,3 +158,6 @@ export const sortOptions = [
   { value: "price-desc", label: "Price: High to Low" },
   { value: "rating", label: "Top Rated" },
 ];
+
+/** Legacy export — kept for unused homepage components */
+export const instagramPosts: { id: string; image: string; alt: string }[] = [];

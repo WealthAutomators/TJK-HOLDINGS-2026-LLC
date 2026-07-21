@@ -2,14 +2,14 @@ import { company } from "./company";
 
 export const faqItems = [
   {
-    question: "What materials are Otanwa Commerce towels made from?",
+    question: "What types of products does TJK HOLDINGS 2026 LLC sell?",
     answer:
-      "Our towels are crafted from premium long-staple cotton, organic cotton, micro-cotton blends, and bamboo rayon depending on the product. Every material is OEKO-TEX certified and selected for softness, absorbency, and durability.",
+      "We offer a curated selection of premium technology and lifestyle products across 12 categories including Electronics, Home, Kitchen, Beauty, Gaming, Office, Sports, Fashion, Baby, Pet, Health, and Bathroom. Every product is vetted for quality, design, and everyday utility.",
   },
   {
-    question: "How should I care for my towels?",
+    question: "How do I know if a product is right for me?",
     answer:
-      "Machine wash warm with like colors. Avoid fabric softener as it reduces absorbency over time. Tumble dry on low or medium heat. Do not bleach. For best results, wash new towels once before first use to remove any manufacturing residue.",
+      "Each product page includes detailed specifications, features, and customer reviews. Our support team is also available Mon–Fri to help with product questions and recommendations.",
   },
   {
     question: "Do you offer free shipping?",
@@ -19,12 +19,12 @@ export const faqItems = [
   {
     question: "How long does shipping take?",
     answer:
-      "Standard shipping delivers in 3–5 business days. Express shipping delivers in 1–2 business days. Orders placed before 2pm EST on business days ship the same day. You'll receive a tracking number via email once your order ships.",
+      "Standard shipping delivers in 3–5 business days. Express shipping delivers in 1–2 business days. Orders placed before 2pm CST on business days ship the same day. You'll receive a tracking number via email once your order ships.",
   },
   {
     question: "What is your return policy?",
     answer:
-      "We accept returns within 30 days of delivery. Items must be unused, unwashed, and in original packaging with tags attached. Visit our Returns page for step-by-step instructions or contact our support team for assistance.",
+      "We accept returns within 30 days of delivery. Items must be unused and in original packaging with all accessories included. Visit our Returns page for step-by-step instructions or contact our support team for assistance.",
   },
   {
     question: "Can I track my order?",
@@ -37,9 +37,9 @@ export const faqItems = [
       "Currently, we ship within the United States only, including Alaska and Hawaii. International shipping is planned for a future expansion. Sign up for our newsletter to be notified when it becomes available.",
   },
   {
-    question: "Are your products ethically made?",
+    question: "Are your products quality guaranteed?",
     answer:
-      "Absolutely. We partner with manufacturers who meet strict ethical and environmental standards. All cotton is responsibly sourced, and our facilities undergo regular third-party audits for fair labor practices.",
+      "Absolutely. Every product in our catalog is selected for build quality, performance, and value. We partner with trusted manufacturers and stand behind every purchase with our 30-day satisfaction guarantee.",
   },
   {
     question: "How do I use a coupon code?",
@@ -55,12 +55,12 @@ export const faqItems = [
 
 export const shippingPolicy = {
   title: "Shipping Policy",
-  description: "Everything you need to know about how we deliver your Otanwa Commerce orders.",
+  description: `Everything you need to know about how ${company.name} delivers your orders.`,
   sections: [
     {
       title: "Processing Time",
       content:
-        "Orders are processed within 1–2 business days. Orders placed before 2:00 PM EST Monday through Friday ship the same day. Orders placed on weekends or holidays ship the next business day.",
+        "Orders are processed within 1–2 business days. Orders placed before 2:00 PM CST Monday through Friday ship the same day. Orders placed on weekends or holidays ship the next business day.",
     },
     {
       title: "Shipping Methods & Rates",
@@ -83,19 +83,19 @@ export const shippingPolicy = {
     },
     {
       title: "Lost or Damaged Packages",
-      content: `If your package arrives damaged or doesn't arrive within 10 business days of the estimated delivery date, please contact us at ${company.email} or ${company.phone}. We'll work with the carrier to resolve the issue and ensure you receive your order.`,
+      content: `If your package arrives damaged or doesn't arrive within 10 business days of the estimated delivery date, please contact us at ${company.email}. We'll work with the carrier to resolve the issue and ensure you receive your order.`,
     },
   ],
 };
 
 export const returnPolicy = {
   title: "Return Policy",
-  description: "We want you to love every Otanwa Commerce purchase. If you're not satisfied, we're here to help.",
+  description: `We want you to love every purchase from ${company.name}. If you're not satisfied, we're here to help.`,
   sections: [
     {
       title: "30-Day Return Window",
       content:
-        "You may return most items within 30 days of delivery for a full refund or exchange. Items must be unused, unwashed, and in their original packaging with all tags attached.",
+        "You may return most items within 30 days of delivery for a full refund or exchange. Items must be unused and in their original packaging with all accessories and tags included.",
     },
     {
       title: "How to Start a Return",
@@ -113,27 +113,27 @@ export const returnPolicy = {
       content: "",
       list: [
         "Items marked as final sale",
-        "Used, washed, or altered products",
-        "Items without original packaging or tags",
+        "Used or opened personal care products",
+        "Items without original packaging or accessories",
         "Gift cards",
       ],
     },
     {
       title: "Exchanges",
       content:
-        "Need a different size or color? Contact our support team and we'll arrange an exchange at no additional shipping cost for the replacement item.",
+        "Need a different model or variant? Contact our support team and we'll arrange an exchange at no additional shipping cost for the replacement item.",
     },
   ],
 };
 
 export const refundPolicy = {
   title: "Refund Policy",
-  description: "Our commitment to fair and transparent refunds for every Otanwa Commerce order.",
+  description: `Our commitment to fair and transparent refunds for every ${company.name} order.`,
   sections: [
     {
       title: "Refund Eligibility",
       content:
-        "Refunds are available for items returned within 30 days of delivery in unused, unwashed condition with original packaging and tags. Sale items are eligible for refund unless marked as final sale.",
+        "Refunds are available for items returned within 30 days of delivery in unused condition with original packaging. Sale items are eligible for refund unless marked as final sale.",
     },
     {
       title: "Refund Processing Time",
@@ -156,19 +156,19 @@ export const refundPolicy = {
     },
     {
       title: "Contact Us",
-      content: `Questions about refunds? Reach our team at ${company.email} or call ${company.phone} Monday through Friday, 9am–6pm EST.`,
+      content: `Questions about refunds? Reach our team at ${company.email} Monday through Friday, 9am–6pm CST.`,
     },
   ],
 };
 
 export const privacyPolicy = {
   title: "Privacy Policy",
-  description: "Last updated: January 1, 2026. How Otanwa Commerce collects, uses, and protects your information.",
+  description: `Last updated: January 1, 2026. How ${company.name} collects, uses, and protects your information.`,
   sections: [
     {
       title: "Information We Collect",
       content:
-        "When you visit our website, create an account, or place an order, we may collect your name, email address, shipping address, phone number, and payment information. We also collect browsing data through cookies to improve your shopping experience.",
+        "When you visit our website, create an account, or place an order, we may collect your name, email address, shipping address, and payment information. We also collect browsing data through cookies to improve your shopping experience.",
     },
     {
       title: "How We Use Your Information",
@@ -195,7 +195,7 @@ export const privacyPolicy = {
     {
       title: "Your Rights",
       content:
-        "You may request access to, correction of, or deletion of your personal data at any time by contacting us at " + company.email + ". California residents have additional rights under the CCPA.",
+        "You may request access to, correction of, or deletion of your personal data at any time by contacting us at " + company.email + ". Texas residents and California residents have additional rights under applicable state privacy laws.",
     },
     {
       title: "Contact",
@@ -206,12 +206,12 @@ export const privacyPolicy = {
 
 export const termsPolicy = {
   title: "Terms & Conditions",
-  description: "Please read these terms carefully before using the Otanwa Commerce website.",
+  description: `Please read these terms carefully before using the ${company.name} website.`,
   sections: [
     {
       title: "Acceptance of Terms",
       content:
-        "By accessing and using the Otanwa Commerce website, you agree to be bound by these Terms and Conditions. If you do not agree, please do not use our website.",
+        `By accessing and using the ${company.name} website, you agree to be bound by these Terms and Conditions. If you do not agree, please do not use our website.`,
     },
     {
       title: "Products & Pricing",
@@ -226,17 +226,17 @@ export const termsPolicy = {
     {
       title: "Intellectual Property",
       content:
-        "All content on this website — including text, images, logos, and design — is the property of Otanwa Commerce and protected by copyright and trademark laws. You may not reproduce, distribute, or use our content without written permission.",
+        `All content on this website — including text, images, logos, and design — is the property of ${company.name} and protected by copyright and trademark laws. You may not reproduce, distribute, or use our content without written permission.`,
     },
     {
       title: "Limitation of Liability",
       content:
-        "Otanwa Commerce shall not be liable for any indirect, incidental, or consequential damages arising from your use of our website or products. Our total liability shall not exceed the amount you paid for the product in question.",
+        `${company.name} shall not be liable for any indirect, incidental, or consequential damages arising from your use of our website or products. Our total liability shall not exceed the amount you paid for the product in question.`,
     },
     {
       title: "Governing Law",
       content:
-        "These terms are governed by the laws of the State of Oregon, United States. Any disputes shall be resolved in the courts of Multnomah County, Oregon.",
+        "These terms are governed by the laws of the State of Texas, United States. Any disputes shall be resolved in the courts of Bell County, Texas.",
     },
   ],
 };

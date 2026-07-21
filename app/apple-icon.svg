@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 48 48">
-  <rect width="48" height="48" rx="10" fill="#1B4332"/>
-  <text x="24" y="25" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="26" font-weight="700">O</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <rect width="180" height="180" rx="40" fill="#111827"/>
+  <polygon points="40,30 110,30 110,80 85,80 85,150 65,150 65,80 40,80" fill="#FFFFFF"/>
+  <polygon points="85,30 110,30 110,55 85,55" fill="#2563EB"/>
+  <polygon points="65,100 85,100 85,125 65,125" fill="#2563EB"/>
 </svg>

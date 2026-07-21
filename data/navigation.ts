@@ -3,33 +3,32 @@ import { categories } from "./categories";
 
 export const navigationLinks: NavLink[] = [
   { label: "Home", href: "/" },
-  { label: "Shop", href: "/shop" },
+  { label: "Products", href: "/shop" },
+  { label: "Technology", href: "/#technology" },
   {
-    label: "Categories",
+    label: "Collections",
     href: "/categories",
     children: categories.map((c) => ({
       label: c.name,
       href: `/categories/${c.slug}`,
     })),
   },
-  { label: "New Arrivals", href: "/new-arrivals" },
-  { label: "Best Sellers", href: "/best-sellers" },
-  { label: "About", href: "/about" },
-  { label: "Contact", href: "/contact" },
+  { label: "New", href: "/new-arrivals" },
+  { label: "Support", href: "/faq" },
 ];
 
 export const footerLinks = {
-  company: [
-    { label: "About Us", href: "/about" },
-    { label: "Our Story", href: "/about" },
-    { label: "Privacy Policy", href: "/privacy" },
-    { label: "Terms & Conditions", href: "/terms" },
-  ],
-  shop: [
+  products: [
     { label: "All Products", href: "/shop" },
     { label: "New Arrivals", href: "/new-arrivals" },
     { label: "Best Sellers", href: "/best-sellers" },
-    { label: "Deals", href: "/shop?sale=true" },
+    { label: "Collections", href: "/categories" },
+  ],
+  company: [
+    { label: "About Us", href: "/about" },
+    { label: "Our Technology", href: "/#technology" },
+    { label: "Privacy Policy", href: "/privacy" },
+    { label: "Terms & Conditions", href: "/terms" },
   ],
   support: [
     { label: "FAQ", href: "/faq" },
@@ -40,8 +39,7 @@ export const footerLinks = {
   contact: [
     { label: "Contact Us", href: "/contact" },
     { label: "Track Order", href: "/track-order" },
-    { label: "Store Locator", href: "/contact" },
-    { label: "Gift Cards", href: "/shop" },
+    { label: "Email Support", href: "/contact" },
   ],
 };
 

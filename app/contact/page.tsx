@@ -8,7 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
-import { Mail, MapPin, Phone, Clock, CheckCircle } from "lucide-react";
+import { Mail, MapPin, Clock, CheckCircle } from "lucide-react";
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
@@ -37,7 +37,6 @@ export default function ContactPage() {
 
             <div className="mt-8 space-y-6">
               {[
-                { icon: Phone, label: "Phone", value: company.phone },
                 { icon: Mail, label: "Email", value: company.email },
                 {
                   icon: MapPin,
@@ -47,8 +46,8 @@ export default function ContactPage() {
                 { icon: Clock, label: "Hours", value: company.hours },
               ].map(({ icon: Icon, label, value }) => (
                 <div key={label} className="flex items-start gap-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/10">
-                    <Icon className="h-4 w-4 text-primary" />
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-secondary/10">
+                    <Icon className="h-4 w-4 text-secondary" />
                   </div>
                   <div>
                     <p className="font-medium">{label}</p>
@@ -59,12 +58,12 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <div className="rounded-xl border border-border bg-white p-6 md:p-8">
+          <div className="rounded-xl border border-border bg-card p-6 md:p-8">
             <h2 className="text-xl font-semibold">Send a Message</h2>
 
             {submitted ? (
               <div className="mt-6 flex flex-col items-center py-8 text-center">
-                <CheckCircle className="h-12 w-12 text-primary" />
+                <CheckCircle className="h-12 w-12 text-secondary" />
                 <p className="mt-4 text-lg font-medium">Message Sent!</p>
                 <p className="mt-2 text-sm text-muted-foreground">
                   Thank you for reaching out. We&apos;ll get back to you within one business day.

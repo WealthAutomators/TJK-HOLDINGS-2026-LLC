@@ -6,7 +6,7 @@ import { StarRating } from "@/components/ui/star-rating";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import Image from "next/image";
-import { Check, Award, Leaf, Heart } from "lucide-react";
+import { Check, Award, Cpu, Heart } from "lucide-react";
 
 export const metadata = { title: "About Us" };
 
@@ -22,32 +22,32 @@ export default function AboutPage() {
       <Container className="pb-16">
         <div className="grid items-center gap-10 py-12 md:grid-cols-2 lg:gap-16">
           <div className="relative aspect-[4/3] overflow-hidden rounded-xl border border-border">
-            <Image src="/banners/about.jpg" alt="About Otanwa Commerce" fill className="object-cover" sizes="50vw" />
+            <Image src="/banners/about.jpg" alt={`About ${company.name}`} fill className="object-cover" sizes="50vw" />
           </div>
           <PageSection title="Our Story">
             <p>
-              Otanwa Commerce was founded with a simple belief: the towels and linens you use every day
-              should feel exceptional. What started as a small family operation in Portland, Oregon has
-              grown into a trusted name for premium home textiles across the United States.
+              TJK HOLDINGS 2026 LLC was founded with a clear vision: technology and innovation should
+              elevate everyday life, not complicate it. Based in Belton, Texas, we curate premium products
+              that combine thoughtful design, reliable performance, and lasting value.
             </p>
             <p className="mt-4">
-              We work directly with skilled manufacturers to source the finest long-staple cotton,
-              ensuring every product meets our standards for softness, absorbency, and longevity.
-              Every item in our collection is designed to get better with time — not wear out.
+              From smart home essentials to cutting-edge electronics, every item in our catalog is
+              selected through a rigorous vetting process. We partner with trusted manufacturers to
+              ensure our customers receive products that meet the highest standards of quality and innovation.
             </p>
           </PageSection>
         </div>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            { icon: Award, title: "Premium Quality", desc: "600 GSM cotton and OEKO-TEX certified materials on every product." },
-            { icon: Leaf, title: "Sustainably Sourced", desc: "Ethically manufactured with eco-conscious packaging and shipping." },
+            { icon: Award, title: "Premium Quality", desc: "Every product vetted for build quality, performance, and design excellence." },
+            { icon: Cpu, title: "Innovation First", desc: "Curated selection of technology that enhances modern everyday living." },
             { icon: Heart, title: "Customer First", desc: "30-day returns, responsive support, and a satisfaction guarantee." },
-            { icon: Check, title: "Built to Last", desc: "Double-stitched hems and colorfast dyes that survive hundreds of washes." },
+            { icon: Check, title: "Trusted Selection", desc: "Transparent specifications and honest reviews on every product page." },
           ].map(({ icon: Icon, title, desc }) => (
-            <div key={title} className="rounded-lg border border-border bg-white p-6 text-center">
-              <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
-                <Icon className="h-5 w-5 text-primary" />
+            <div key={title} className="rounded-lg border border-border bg-card p-6 text-center">
+              <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-secondary/10">
+                <Icon className="h-5 w-5 text-secondary" />
               </div>
               <h3 className="font-semibold">{title}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{desc}</p>
@@ -58,7 +58,7 @@ export default function AboutPage() {
         <PageSection title="What Our Customers Say" className="mt-16">
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {testimonials.map((t) => (
-              <div key={t.id} className="rounded-lg border border-border bg-white p-6">
+              <div key={t.id} className="rounded-lg border border-border bg-card p-6">
                 <StarRating rating={t.rating} showCount={false} size="md" />
                 <p className="mt-4 text-sm leading-relaxed text-muted-foreground">&ldquo;{t.text}&rdquo;</p>
                 <p className="mt-4 text-sm font-medium">{t.name}</p>

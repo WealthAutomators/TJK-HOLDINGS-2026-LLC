@@ -28,7 +28,7 @@ interface CartContextType {
 const CartContext = createContext<CartContextType | undefined>(undefined);
 
 export function CartProvider({ children }: { children: ReactNode }) {
-  const [storedItems, setStoredItems, isHydrated] = useLocalStorage<StoredCartItem[]>("otanwa-cart", []);
+  const [storedItems, setStoredItems, isHydrated] = useLocalStorage<StoredCartItem[]>("tjk-cart", []);
 
   const items: CartItem[] = useMemo(() => {
     return storedItems

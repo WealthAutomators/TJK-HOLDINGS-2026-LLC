@@ -19,13 +19,14 @@ export function Newsletter() {
   };
 
   return (
-    <section className="py-12 md:py-16">
-      <Container>
-        <div className="rounded-xl border border-border bg-muted/30 px-6 py-12 text-center md:px-16 md:py-16">
-          <h2 className="text-2xl font-semibold tracking-tight md:text-3xl">{newsletter.title}</h2>
+    <section className="relative py-16 md:py-20">
+      <div className="pointer-events-none absolute inset-0 mesh-gradient opacity-50" />
+      <Container className="relative">
+        <div className="glass-panel mx-auto max-w-2xl rounded-2xl px-8 py-12 text-center shadow-lg md:px-16 md:py-16">
+          <h2 className="font-heading text-2xl font-bold tracking-tight md:text-3xl">{newsletter.title}</h2>
           <p className="mx-auto mt-3 max-w-lg text-muted-foreground">{newsletter.description}</p>
           {submitted ? (
-            <p className="mt-8 text-sm font-medium text-primary">Thank you for subscribing!</p>
+            <p className="mt-8 text-sm font-medium text-secondary">Thank you for subscribing!</p>
           ) : (
             <form onSubmit={handleSubmit} className="mx-auto mt-8 flex max-w-md flex-col gap-3 sm:flex-row">
               <Input
@@ -34,7 +35,7 @@ export function Newsletter() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
-                className="flex-1 bg-white"
+                className="flex-1 bg-white/80"
               />
               <Button type="submit" size="lg" className="shrink-0">
                 {newsletter.buttonText}

@@ -49,29 +49,29 @@ const REVIEW_TITLES_3 = [
 ];
 
 const BODIES_5 = [
-  "I've gone through a lot of towels over the years and these are by far the best. They're incredibly absorbent and stay soft after multiple washes. Already ordered a second set for the guest bathroom.",
-  "Bought these after reading the reviews and I'm so glad I did. The quality is immediately noticeable — thick, plush, and they dry quickly. My whole family loves them.",
-  "We replaced all our old towels with these and the difference is night and day. They feel like something you'd find at a nice hotel. Washing instructions were easy to follow.",
-  "I've had these for about two months now and they still look and feel brand new. No fading, no thinning. The color is exactly as shown. Very impressed with Otanwa Commerce.",
-  "Gifted a set to my mom and she called me twice to say how much she loves them. That says it all. Ordering more for myself now.",
-  "The absorbency on these is incredible. I have thick hair and one of these towels actually dries it properly. Haven't found that with other brands.",
-  "Quality you can feel the moment you pick them up. Stitched well, no loose threads, and they fluff up beautifully in the dryer. 10/10 would recommend.",
-  "Our old towels were scratchy and worn out. These are the complete opposite — soft, substantial, and they actually get softer with each wash. Very happy customer.",
-  "I was skeptical about ordering towels online but these delivered. Literally. Fast shipping and the product quality is top notch. Already on my third wash cycle with zero issues.",
-  "Perfect weight — not too heavy, not too thin. They hang nicely on the rack and dry between uses without getting that musty smell. Details matter and Otanwa nailed it.",
+  "I've tried a lot of products in this category and this one stands out. Build quality is excellent, setup was effortless, and performance exceeds expectations. Already recommended to friends.",
+  "Bought this after reading the reviews and I'm so glad I did. The design is sleek, it works flawlessly, and the attention to detail is immediately noticeable. Exactly what I needed.",
+  "Replaced my old device with this and the difference is night and day. Premium feel, reliable performance, and it looks great in my space. Very impressed with TJK HOLDINGS.",
+  "I've had this for about two months now and it still performs like new. No issues, no wear — just consistent quality. The specs were accurate and delivery was fast.",
+  "Gifted this to a family member and they absolutely loved it. That says it all. Ordering another one for myself now.",
+  "The performance on this is incredible. Fast, responsive, and intuitive to use. Haven't found anything comparable at this price point.",
+  "Quality you can feel the moment you unbox it. Well-built, thoughtfully designed, and it integrates seamlessly into daily life. 10/10 would recommend.",
+  "Our previous product was outdated and frustrating. This is the complete opposite — modern, reliable, and genuinely useful every day. Very happy customer.",
+  "I was skeptical about ordering online but TJK HOLDINGS delivered. Fast shipping and the product quality is top notch. Zero issues after weeks of daily use.",
+  "Perfect balance of form and function. Looks premium on the desk and performs exactly as described. Details matter and TJK nailed it.",
 ];
 
 const BODIES_4 = [
-  "Really nice towels overall. Soft and absorbent. Took a little longer to ship than expected but the product itself is great. Would still recommend.",
-  "Good quality for the price. They're soft and hold up well in the wash. Only reason for 4 stars instead of 5 is they're slightly smaller than I imagined from the photos.",
-  "Very pleased with the purchase. The color is beautiful and they feel luxurious. Lost one star because one towel had a small loose thread, but customer service was responsive.",
-  "Solid towels that do the job well. Absorbent and soft. My only note is they shed a little on the first wash, but that's normal for new terry. Much better after the second wash.",
-  "Happy with these. Good thickness and they dry fast. Would have given 5 stars if the packaging was a bit nicer for gifting, but the product itself is excellent.",
+  "Really great product overall. Well-built and performs as advertised. Took a little longer to ship than expected but the product itself is excellent. Would still recommend.",
+  "Good quality for the price. Works well and the design is clean. Only reason for 4 stars instead of 5 is it's slightly smaller than I imagined from the photos.",
+  "Very pleased with the purchase. The finish is beautiful and it feels premium. Lost one star because the packaging could be nicer for gifting, but the product itself is excellent.",
+  "Solid product that does the job well. Reliable and well-designed. My only note is the manual could be clearer, but setup was still straightforward.",
+  "Happy with this purchase. Good performance and intuitive controls. Would have given 5 stars if battery life was slightly longer, but it's still very good.",
 ];
 
 const BODIES_3 = [
-  "They're fine. Not bad quality but I expected more given the price point and reviews. They work, but I've had better from other brands at similar price.",
-  "Decent towels. Absorbency is okay but not amazing. They look nice in the bathroom. Might improve after a few more washes — we'll see.",
+  "It's fine. Not bad quality but I expected more given the price point and reviews. It works, but I've seen better from other brands at similar price.",
+  "Decent product. Performance is okay but not amazing. It looks nice and functions as described. Might improve with a firmware update — we'll see.",
   "Average product. Does what it's supposed to do but nothing special stood out to me. Shipping was quick at least.",
 ];
 
