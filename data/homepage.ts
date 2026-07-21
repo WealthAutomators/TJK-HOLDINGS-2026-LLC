@@ -7,6 +7,7 @@ import {
 
 export const heroProduct = {
   slug: "aurora-wireless-earbuds-pro",
+  heroImage: "/hero/hero-lifestyle.jpg",
   headline: "Technology Designed To Elevate Everyday Life.",
   subheadline:
     "Discover premium products engineered for modern living — where innovation meets everyday comfort.",

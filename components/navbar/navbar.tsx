@@ -65,18 +65,20 @@ export function Navbar() {
       className={cn(
         "fixed top-0 z-50 w-full transition-all duration-300",
         isTransparent
-          ? "bg-transparent"
+          ? "bg-[#FAFBFC]/80 backdrop-blur-sm"
           : "glass-panel border-b border-border/50 shadow-sm"
       )}
     >
       <Container>
-        <div className="flex h-16 items-center justify-between gap-4 lg:h-[72px]">
+        <div className="grid h-16 grid-cols-[auto_1fr_auto] items-center gap-4 lg:h-[72px] lg:gap-8">
+          {/* Logo */}
           <Link href="/" className="relative z-10 shrink-0">
             <Image src="/logo/logo.svg" alt={company.name} width={180} height={48} priority />
           </Link>
 
-          <nav className="absolute left-1/2 hidden -translate-x-1/2 lg:block">
-            <ul className="flex items-center gap-1">
+          {/* Center navigation */}
+          <nav className="hidden justify-center lg:flex">
+            <ul className="flex items-center gap-0.5">
               {navigationLinks.map((link) => (
                 <li
                   key={link.href}
@@ -86,12 +88,7 @@ export function Navbar() {
                 >
                   <Link
                     href={link.href}
-                    className={cn(
-                      "block px-4 py-2 text-sm font-medium transition-colors",
-                      isTransparent
-                        ? "text-foreground hover:text-secondary"
-                        : "text-foreground hover:text-secondary"
-                    )}
+                    className="block px-4 py-2 text-sm font-medium text-foreground transition-colors hover:text-secondary"
                   >
                     {link.label}
                   </Link>
@@ -113,21 +110,22 @@ export function Navbar() {
             </ul>
           </nav>
 
-          <div className="flex items-center gap-1 sm:gap-2">
+          {/* Search + action icons */}
+          <div className="flex items-center justify-end gap-2 sm:gap-3">
             <div ref={searchRef} className="relative hidden md:block">
               <form onSubmit={handleSearchSubmit}>
                 <div className="relative">
                   <button
                     type="submit"
-                    className="absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground transition-colors hover:text-secondary"
+                    className="absolute left-3.5 top-1/2 -translate-y-1/2 text-muted-foreground transition-colors hover:text-secondary"
                     aria-label="Search products"
                   >
                     <Search className="h-4 w-4" />
                   </button>
                   <Input
                     type="search"
-                    placeholder="Search..."
-                    className="h-9 w-44 border-border/50 bg-white/60 pl-9 lg:w-52"
+                    placeholder="Search products..."
+                    className="h-10 w-48 border-border/40 bg-white/70 pl-10 lg:ml-4 lg:w-56 xl:w-64"
                     value={searchQuery}
                     onChange={(e) => {
                       setSearchQuery(e.target.value);
@@ -138,13 +136,13 @@ export function Navbar() {
                 </div>
               </form>
               {searchOpen && searchQuery.trim().length > 0 && (
-                <div className="absolute right-0 top-full z-50 mt-1 w-72 rounded-xl glass-panel py-2 shadow-lg">
+                <div className="absolute right-0 top-full z-50 mt-2 w-80 rounded-xl glass-panel py-2 shadow-lg">
                   {searchResults.length > 0 ? (
                     searchResults.map((product) => (
                       <Link
                         key={product.id}
                         href={`/product/${product.slug}`}
-                        className="flex items-center gap-3 px-4 py-2 hover:bg-muted/50"
+                        className="flex items-center gap-3 px-4 py-2.5 hover:bg-muted/50"
                         onClick={() => {
                           setSearchOpen(false);
                           setSearchQuery("");
@@ -168,49 +166,51 @@ export function Navbar() {
               )}
             </div>
 
-            <Button
-              variant="ghost"
-              size="icon"
-              className="md:hidden"
-              onClick={() => {
-                setSearchOpen((prev) => !prev);
-                setMobileOpen(false);
-              }}
-            >
-              <Search className="h-5 w-5" />
-            </Button>
+            <div className="flex items-center gap-0.5 sm:gap-1 md:ml-2 md:border-l md:border-border/40 md:pl-5">
+              <Button
+                variant="ghost"
+                size="icon"
+                className="md:hidden"
+                onClick={() => {
+                  setSearchOpen((prev) => !prev);
+                  setMobileOpen(false);
+                }}
+              >
+                <Search className="h-5 w-5" />
+              </Button>
 
-            <Button variant="ghost" size="icon" asChild className="relative">
-              <Link href="/wishlist" aria-label="Wishlist">
-                <Heart className="h-5 w-5" />
-                {wishlist.length > 0 && (
-                  <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-accent text-[10px] font-bold text-white">
-                    {wishlist.length}
-                  </span>
-                )}
-              </Link>
-            </Button>
+              <Button variant="ghost" size="icon" asChild className="relative">
+                <Link href="/wishlist" aria-label="Wishlist">
+                  <Heart className="h-5 w-5" />
+                  {wishlist.length > 0 && (
+                    <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-accent text-[10px] font-bold text-white">
+                      {wishlist.length}
+                    </span>
+                  )}
+                </Link>
+              </Button>
 
-            <Button variant="ghost" size="icon" asChild>
-              <Link href="/profile" aria-label="Account">
-                <User className="h-5 w-5" />
-              </Link>
-            </Button>
+              <Button variant="ghost" size="icon" asChild>
+                <Link href="/profile" aria-label="Account">
+                  <User className="h-5 w-5" />
+                </Link>
+              </Button>
 
-            <Button variant="ghost" size="icon" asChild className="relative">
-              <Link href="/cart" aria-label="Cart">
-                <ShoppingBag className="h-5 w-5" />
-                {itemCount > 0 && (
-                  <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] font-bold text-white">
-                    {itemCount}
-                  </span>
-                )}
-              </Link>
-            </Button>
+              <Button variant="ghost" size="icon" asChild className="relative">
+                <Link href="/cart" aria-label="Cart">
+                  <ShoppingBag className="h-5 w-5" />
+                  {itemCount > 0 && (
+                    <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] font-bold text-white">
+                      {itemCount}
+                    </span>
+                  )}
+                </Link>
+              </Button>
 
-            <Button variant="ghost" size="icon" className="lg:hidden" onClick={() => setMobileOpen(!mobileOpen)}>
-              {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-            </Button>
+              <Button variant="ghost" size="icon" className="lg:hidden" onClick={() => setMobileOpen(!mobileOpen)}>
+                {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+              </Button>
+            </div>
           </div>
         </div>
       </Container>
