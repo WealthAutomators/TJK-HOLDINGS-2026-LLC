@@ -13,7 +13,7 @@ export function CustomerReviews() {
       <Container>
         <SectionHeading
           title="Customer Reviews"
-          subtitle="Trusted by thousands of satisfied customers"
+          subtitle="What customers say about the products they use every day."
           className="[&_h2]:text-white [&_p]:text-white/60"
         />
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">

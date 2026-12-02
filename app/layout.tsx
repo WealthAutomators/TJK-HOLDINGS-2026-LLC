@@ -43,14 +43,6 @@ const organizationJsonLd = {
   description: company.description,
   email: company.email,
   url: "https://tjkholdings2026.com",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: company.address.street,
-    addressLocality: company.address.city,
-    addressRegion: company.address.state,
-    postalCode: company.address.zip,
-    addressCountry: company.address.country,
-  },
   sameAs: [
     company.social.instagram,
     company.social.facebook,

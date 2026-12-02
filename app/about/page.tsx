@@ -27,7 +27,7 @@ export default function AboutPage() {
           <PageSection title="Our Story">
             <p>
               TJK HOLDINGS 2026 LLC was founded with a clear vision: technology and innovation should
-              elevate everyday life, not complicate it. Based in Belton, Texas, we curate premium products
+              elevate everyday life, not complicate it. We curate premium products
               that combine thoughtful design, reliable performance, and lasting value.
             </p>
             <p className="mt-4">

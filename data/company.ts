@@ -4,13 +4,6 @@ export const company = {
   description:
     "TJK HOLDINGS 2026 LLC is a premium technology lifestyle destination offering thoughtfully selected products that combine quality, innovation, and value for modern living.",
   email: "tjkholdings2026llc@gmail.com",
-  address: {
-    street: "1921 N BEAL ST",
-    city: "BELTON",
-    state: "TX",
-    zip: "76513",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/tjkholdings2026",
     facebook: "https://facebook.com/tjkholdings2026",
