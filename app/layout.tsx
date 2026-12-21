@@ -4,6 +4,7 @@ import "./globals.css";
 import { Navbar } from "@/components/navbar/navbar";
 import { Footer } from "@/components/footer/footer";
 import { Providers } from "@/components/providers/Providers";
+import { MaintenanceBanner } from "@/components/maintenance-banner";
 import { company } from "@/data/company";
 
 const inter = Inter({
@@ -65,6 +66,7 @@ export default function RootLayout({
         />
       </head>
       <body className="flex min-h-full flex-col bg-background">
+        <MaintenanceBanner overlay />
         <Providers>
           <Navbar />
           <main className="flex-1 pt-16 lg:pt-[72px]">{children}</main>

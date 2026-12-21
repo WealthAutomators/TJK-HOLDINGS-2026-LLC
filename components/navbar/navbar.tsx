@@ -63,7 +63,7 @@ export function Navbar() {
   return (
     <header
       className={cn(
-        "fixed top-0 z-50 w-full transition-all duration-300",
+        "fixed top-[var(--maintenance-banner-h,0px)] z-50 w-full transition-all duration-300",
         isTransparent
           ? "bg-[#FAFBFC]/80 backdrop-blur-sm"
           : "glass-panel border-b border-border/50 shadow-sm"
